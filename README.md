@@ -40,14 +40,14 @@ pip install -r requirements.txt
 python3 scripts/reproduce_all_values.py
 ```
 
-Running `scripts/reproduce_all_values.py` verifies all sample-size invariants (`234` Cohort C domains, `346` pure human Domainome domains, `4,385` calorimetry mutations across `197` PDB chains, `63`/`216` ProteinGym assays, and three-scale logit-lens trajectories) and writes reproduced statistics to `output/reproduced_values.json` and `output/table1_summary.tsv`.
+Running `scripts/reproduce_all_values.py` verifies all sample-size invariants (Cohort 1: `63`/`216` ProteinGym assays; Cohort 2: `234` natural vs *de novo* Tsuboyama domains; Cohort 3: `346` native human domains assayed in yeast from Domainome; Cohort 4: `4,385` full-length denaturation mutations across `197` PDB chains; plus three-scale logit-lens trajectories) and writes reproduced statistics to `output/reproduced_values.json` and `output/table1_summary.tsv`.
 
 ## Public Data Sources
 
-- **ProteinGym v1.3**: https://proteingym.org
-- **Tsuboyama Mega-Scale Folding Dataset**: https://doi.org/10.5281/zenodo.7992926
-- **Domainome v1 (Human In-Cell aPCA)**: https://doi.org/10.5281/zenodo.13913786
-- **FireProtDB / S669 / Ssym**: https://loschmidt.chemi.muni.cz/fireprotdb/ ; https://folding.biofold.org/ddgun/
+- **ProteinGym v1.3 (Cohort 1)**: https://proteingym.org
+- **Tsuboyama Mega-Scale Folding Dataset (Cohort 2)**: https://doi.org/10.5281/zenodo.7992926
+- **Domainome v1 (Cohort 3, human domains in yeast aPCA)**: https://doi.org/10.5281/zenodo.13913786
+- **FireProtDB / S669 / Ssym (Cohort 4)**: https://loschmidt.chemi.muni.cz/fireprotdb/ ; https://folding.biofold.org/ddgun/
 - **Pretrained Models**: ESM-2 / ESMC (Meta AI / EvolutionaryScale), RITA (LightOn), ProteinMPNN (IPD).
 
 ## Licence
