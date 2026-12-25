@@ -11,6 +11,7 @@ Scaling evolutionary protein language models (pLMs) to billions of parameters mo
 ```text
 .
 ├── data/                                               # Processed per-domain, per-assay, calorimetry & layerwise TSV tables
+│   ├── DATA_DICTIONARY.md                              # Exact mapping between processed TSVs and manuscript Cohorts 1–4
 │   ├── table1_cohortC_natural145_vs_denovo89_all_models.tsv
 │   ├── table2_cohortB_domainome346_pure_human_esm2.tsv
 │   ├── table3_cohortA_calorimetry_4385muts_all_models.tsv
@@ -27,8 +28,12 @@ Scaling evolutionary protein language models (pLMs) to billions of parameters mo
 │   ├── esm2_650M_33layers_nat_vs_denovo.tsv
 │   ├── esm2_150M_30layers_nat_vs_denovo.tsv
 │   └── cohortB_domainome346_exactN010_esm2_3B_L24_36.tsv
+├── figures/                                            # Publication-ready main figures (Figs. 1–5, PDF + 600 dpi PNG)
+├── supplementary/
+│   └── Supplementary_Tables_1_5.xlsx                   # Multi-sheet Supplementary Tables 1–5
 ├── scripts/
 │   └── reproduce_all_values.py                         # Deterministic verification of all manuscript statistics & Table 1
+├── output/                                             # Reproduced headline metrics and Table 1 summary
 ├── requirements.txt
 └── LICENSE
 ```
