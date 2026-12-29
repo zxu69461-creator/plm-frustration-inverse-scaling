@@ -34,11 +34,14 @@ Scaling evolutionary protein language models (pLMs) to billions of parameters mo
 │   └── cohortB_domainome346_exactN010_esm2_3B_L24_36.tsv
 ├── figures/                                            # Publication-ready main figures (Figs. 1–5, PDF + 600 dpi PNG)
 ├── supplementary/
-│   └── Supplementary_Tables_1_7.xlsx                   # Multi-sheet Supplementary Tables 1–7 (incl. S6 Matched Sensitivity & S7 Causal Knockouts)
+│   └── Supplementary_Tables_1_8.xlsx                   # Multi-sheet Supplementary Tables 1–8 (incl. S6 Matched/Clustering/Hou-CV, S7 Cross-Arch Causal, S8 External Func & Dual-Assay)
 ├── scripts/
 │   ├── reproduce_all_values.py                         # Deterministic verification of all manuscript statistics & Table 1
-│   ├── 24_matched_origin_sensitivity.py                # Confounder-matched natural vs de novo sensitivity & 30%-ID clustering
-│   └── 25_esm2_3B_causal_intervention.py               # Live frozen ESM-2 3B terminal FFN vs attention causal knockout suite
+│   ├── 24_matched_origin_sensitivity.py                # Confounder-matched natural vs de novo sensitivity
+│   ├── 25_esm2_3B_causal_intervention.py               # Live frozen ESM-2 3B terminal FFN vs attention causal knockout suite
+│   ├── 26_independent_functional_sites.py              # Zero-circularity PDBe-KB complex interfaces & 10 ProteinGym dual-assay proteins
+│   ├── 27_cross_arch_causal_intervention.py            # Cross-scale (ESM-2 650M), 3-seed L2 norm-matched 3B & RITA-xl 1.2B causal knockouts
+│   └── 28_strict_matching_hou_baseline_and_c4_dedup.py # Strict balanced matching, unfiltered NW complete/CD-HIT clustering, Hou nested CV & Cohort 4 dedup
 ├── output/                                             # Reproduced headline metrics and Table 1 summary
 ├── requirements.txt
 └── LICENSE
